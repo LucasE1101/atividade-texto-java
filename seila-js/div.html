@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <p onmouseover="aparecerTexto()" onmouseout="desaparecerTexto()">
+        Passe o mouse aqui</p>
+    
+    <p id="linha"></p>
+
+    <script>
+        function aparecerTexto(){
+            document.getElementById("linha").innerText = "Mouse em cima da div";
+        }
+
+        function desaparecerTexto(){
+            document.getElementById("linha").innerText = "Mouse saiu da div"
+        
+        }
+    </script>
+
+    </div>
+</body>
+</html>

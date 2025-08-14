@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento onclick</title>
+</head>
+<body>
+    <h2>Evento onclick</h2>
+    <button onclick="mostrarMensagem()">Clique aqui</button> <br><br><br><br>
+
+    <script>
+        function mostrarMensagem(){
+            alert("Você clicou no botão de teste")
+        }
+    </script>
+
+    <p onmouseover="mostrarTexto()" onmouseout="esconderTexto()">
+        Passe o mouse aqui</p>
+    
+    <p id="mensagem"></p>
+
+    <script>
+        function mostrarTexto(){
+            document.getElementById("mensagem").innerText = "Esse é o evento onmouseover";
+        }
+
+        function esconderTexto(){
+            document.getElementById("mensagem").innerText = "";
+        }
+    </script>
+
+
+
+</body>
+</html>
